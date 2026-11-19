@@ -27,6 +27,6 @@ additionalProperties:
   architectures:
     - amd64
     - arm64
-  website: https://github.com/sunnyhmz7010/SeedMeow
-  github: https://github.com/sunnyhmz7010/SeedMeow
-  document: "https://github.com/sunnyhmz7010/SeedMeow#readme"
+  website: https://github.com/hyrchen/SeedMeow
+  github: https://github.com/hyrchen/SeedMeow
+  document: "https://github.com/hyrchen/SeedMeow#readme"

@@ -27,6 +27,6 @@ additionalProperties:
   architectures:
     - amd64
     - arm64
-  website: https://github.com/sunnyhmz7010/mmwx-probe-theme-adapter
-  github: https://github.com/sunnyhmz7010/mmwx-probe-theme-adapter
-  document: "https://github.com/sunnyhmz7010/mmwx-probe-theme-adapter#readme"
+  website: https://github.com/hyrchen/mmwx-probe-theme-adapter
+  github: https://github.com/hyrchen/mmwx-probe-theme-adapter
+  document: "https://github.com/hyrchen/mmwx-probe-theme-adapter#readme"
